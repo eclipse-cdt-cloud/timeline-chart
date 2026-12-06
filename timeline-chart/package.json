@@ -18,7 +18,7 @@
   },
   "dependencies": {
     "@types/lodash.throttle": "^4.1.4",
-    "glob": "^7.1.6",
+    "glob": "^14.0.6",
     "keyboard-key": "1.1.0",
     "lodash.throttle": "^4.1.1",
     "pixi.js-legacy": "^7.3.2"
